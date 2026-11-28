@@ -1,5 +1,5 @@
-package br.ufc.crateus.abrigo.exception;
 
+package exception;
 
 public class AbrigoException extends Exception {
 
@@ -9,9 +9,7 @@ public class AbrigoException extends Exception {
         super(mensagem);
     }
 
-   
     public String getTitulo() {
         return "Operação não permitida";
     }
 }
-
