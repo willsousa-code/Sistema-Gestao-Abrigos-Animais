@@ -1,8 +1,16 @@
+
 package exception;
 
-public class AnimalIndisponivelException extends RuntimeException {
+public class AnimalIndisponivelException extends AbrigoException {
 
-    public AnimalIndisponivelException(String mensagem) {
-        super(mensagem);
+    private static final long serialVersionUID = 1L;
+
+    public AnimalIndisponivelException(String nomeAnimal, String situacao) {
+        super("O animal \"" + nomeAnimal + "\" não está disponível para adoção (situação: " + situacao + ").");
+    }
+
+    @Override
+    public String getTitulo() {
+        return "Animal indisponível";
     }
 }
