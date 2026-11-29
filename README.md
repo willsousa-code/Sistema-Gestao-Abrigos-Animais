@@ -35,7 +35,7 @@ O projeto contempla os seguintes conceitos:
 
 Integrantes
 
-- Willian Sousa Bezerra
+- WILLIAN SOUSA BEZERRA
 - FRANCISCA MIRELE FERREIRA BATISTA
 
 ## Disciplina
