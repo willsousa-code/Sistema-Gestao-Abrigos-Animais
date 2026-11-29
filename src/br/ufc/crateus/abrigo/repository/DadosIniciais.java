@@ -149,7 +149,7 @@ public final class DadosIniciais {
                 EstadoSaude.EM_TRATAMENTO, "Filhote em tratamento de verminose", dias(-7),
                 Temperamento.BRINCALHAO, "Fêmea", false);
 
-        Animal kike = animal(db, "Zeca", Especie.OUTRO, "Calopsita", 2, Porte.PEQUENO,
+        Animal zeca = animal(db, "Zeca", Especie.OUTRO, "Calopsita", 2, Porte.PEQUENO,
                 EstadoSaude.SAUDAVEL, "Saudável", dias(-45),
                 Temperamento.BRINCALHAO, "Macho", false);
 
