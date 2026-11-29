@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Executar Lar de Patas",
+            "request": "launch",
+            "mainClass": "br.ufc.crateus.abrigo.Main",
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "Testes das regras de negócio",
+            "request": "launch",
+            "mainClass": "br.ufc.crateus.abrigo.teste.TesteRegrasNegocio",
+            "vmArgs": "-Dstdout.encoding=UTF-8",
+            "console": "integratedTerminal"
+        }
+    ]
+}
