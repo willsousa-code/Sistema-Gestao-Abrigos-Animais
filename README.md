@@ -1,4 +1,4 @@
-Sistema de Gerenciamento de Abrigos e Resgates de Animais
+Lar de Patas — Sistema de Gestão de Abrigos e Resgates de Animais
 
 Sobre o projeto
 
