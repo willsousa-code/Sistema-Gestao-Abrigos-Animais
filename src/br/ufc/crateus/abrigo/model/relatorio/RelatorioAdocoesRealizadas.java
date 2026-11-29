@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
-/** Histórico completo de adoções, incluindo devoluções. */
+
 public class RelatorioAdocoesRealizadas extends Relatorio {
 
     private final List<Adocao> adocoes;

@@ -1,6 +1,6 @@
 package br.ufc.crateus.abrigo.model.usuario;
 
-/** Perfis de usuário existentes no sistema. */
+
 public enum TipoUsuario {
     VOLUNTARIO("Voluntário"),
     VETERINARIO("Veterinário"),

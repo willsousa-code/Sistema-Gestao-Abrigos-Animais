@@ -6,7 +6,7 @@ import br.ufc.crateus.abrigo.util.GeradorId;
 
 import java.time.LocalDate;
 
-/** Inscrição de um voluntário em um evento ou atividade (associação entre os dois objetos). */
+
 public class Inscricao implements Identificavel {
 
     private final int id;

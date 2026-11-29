@@ -7,10 +7,7 @@ import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/**
- * Fotografia dos indicadores gerais do abrigo, exibida na tela de estatísticas.
- * Objeto somente leitura: os valores são definidos no construtor.
- */
+
 public class Estatisticas {
 
     private final int animaisCadastrados;
@@ -49,7 +46,7 @@ public class Estatisticas {
         this.taxaMensal = new LinkedHashMap<>(taxaMensal);
     }
 
-    /** Taxa geral = animais adotados ÷ animais cadastrados (como no protótipo). */
+    
     public double getTaxaAdocao() {
         return animaisCadastrados == 0 ? 0 : animaisAdotados * 100.0 / animaisCadastrados;
     }

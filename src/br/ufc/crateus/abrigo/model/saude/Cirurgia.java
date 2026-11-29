@@ -5,7 +5,7 @@ import br.ufc.crateus.abrigo.model.usuario.Veterinario;
 
 import java.time.LocalDate;
 
-/** Procedimento cirúrgico realizado no animal. */
+
 public class Cirurgia extends RegistroMedico {
 
     private final String procedimento;

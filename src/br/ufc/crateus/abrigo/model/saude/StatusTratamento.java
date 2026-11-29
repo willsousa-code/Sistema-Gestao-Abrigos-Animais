@@ -1,6 +1,6 @@
 package br.ufc.crateus.abrigo.model.saude;
 
-/** Situação de um tratamento. */
+
 public enum StatusTratamento {
     EM_ANDAMENTO("Em andamento"),
     CONCLUIDO("Concluído"),

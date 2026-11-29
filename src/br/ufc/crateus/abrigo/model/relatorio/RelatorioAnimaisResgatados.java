@@ -11,7 +11,6 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
-/** Quantidade e lista de animais resgatados, por situação e por mês de resgate. */
 public class RelatorioAnimaisResgatados extends Relatorio {
 
     private final List<Animal> animais;

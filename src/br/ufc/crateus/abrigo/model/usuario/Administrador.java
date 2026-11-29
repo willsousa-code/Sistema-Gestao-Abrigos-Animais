@@ -3,11 +3,8 @@ package br.ufc.crateus.abrigo.model.usuario;
 import java.util.EnumSet;
 import java.util.Set;
 
-/**
- * Administrador do abrigo: gerencia animais, usuários, adoções e eventos.
- * Pode consultar o histórico médico, mas não pode alterá-lo (regra 4).
- */
-public class Administrador extends Usuario {
+public 
+class Administrador extends Usuario {
 
     private static final Set<Permissao> PERMISSOES = EnumSet.of(
             Permissao.VISUALIZAR_ANIMAIS,

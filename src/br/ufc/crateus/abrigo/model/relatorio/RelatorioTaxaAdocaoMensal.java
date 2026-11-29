@@ -9,12 +9,6 @@ import java.time.YearMonth;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Taxa de adoção mês a mês.
- * <p>
- * Taxa do mês = adoções do mês ÷ animais que estavam no abrigo naquele mês × 100,
- * onde "no abrigo" = resgatado até o fim do mês e não adotado antes do início do mês.
- */
 public class RelatorioTaxaAdocaoMensal extends Relatorio {
 
     private final List<Animal> animais;
@@ -28,7 +22,7 @@ public class RelatorioTaxaAdocaoMensal extends Relatorio {
         this.meses = meses;
     }
 
-    /** Animais sob cuidado do abrigo durante o mês. Método estático reutilizado pelas estatísticas. */
+    
     public static int animaisNoAbrigo(YearMonth mes, List<Animal> animais, List<Adocao> adocoes) {
         LocalDate inicio = mes.atDay(1);
         LocalDate fim = mes.atEndOfMonth();

@@ -6,12 +6,6 @@ import br.ufc.crateus.abrigo.util.DataUtil;
 
 import java.time.LocalDateTime;
 
-/**
- * Base abstrata de todos os relatórios (padrão Template Method).
- * <p>
- * O método {@link #gerar()} é final e define a estrutura comum (cabeçalho,
- * conteúdo e rodapé); cada subclasse implementa apenas {@link #montarConteudo(StringBuilder)}.
- */
 public abstract class Relatorio implements GeradorRelatorio {
 
     protected static final int LARGURA = 78;
@@ -28,7 +22,6 @@ public abstract class Relatorio implements GeradorRelatorio {
         this.dataGeracao = LocalDateTime.now();
     }
 
-    /** Conteúdo específico de cada relatório. */
     protected abstract void montarConteudo(StringBuilder sb);
 
     @Override
@@ -54,8 +47,7 @@ public abstract class Relatorio implements GeradorRelatorio {
         return dataGeracao;
     }
 
-    // ---------------------------------------------------------------- utilitários para as subclasses
-
+    
     protected static String centralizar(String texto) {
         int espacos = Math.max(0, (LARGURA - texto.length()) / 2);
         return " ".repeat(espacos) + texto;
@@ -69,7 +61,7 @@ public abstract class Relatorio implements GeradorRelatorio {
         sb.append(String.format("  %-38s %s%n", rotulo + ":", valor));
     }
 
-    /** Barra horizontal em texto, proporcional ao valor máximo. */
+    
     protected static String barra(double valor, double maximo, int largura) {
         if (maximo <= 0) {
             return "";

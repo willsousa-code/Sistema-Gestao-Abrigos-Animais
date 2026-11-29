@@ -7,7 +7,7 @@ import br.ufc.crateus.abrigo.model.usuario.Voluntario;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Voluntários com conta ativa e o seu engajamento nas ações da ONG. */
+
 public class RelatorioVoluntariosAtivos extends Relatorio {
 
     private final List<Voluntario> voluntarios;

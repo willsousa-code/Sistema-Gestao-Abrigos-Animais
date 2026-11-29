@@ -16,7 +16,7 @@ import br.ufc.crateus.abrigo.view.componentes.Tema;
 
 import java.util.List;
 
-/** Área do Veterinário: animais, atendimentos, tratamentos, vacinação e relatórios médicos. */
+
 public class AreaVeterinario extends AreaUsuario {
 
     private static final long serialVersionUID = 1L;

@@ -4,10 +4,6 @@ import br.ufc.crateus.abrigo.model.animal.Animal;
 
 import java.time.LocalDateTime;
 
-/**
- * Atividade de apoio do dia a dia (passeios, banho, socialização, transporte),
- * à qual voluntários se candidatam. Pode estar ligada a um animal específico.
- */
 public class AtividadeApoio extends Atividade {
 
     private String tarefa;

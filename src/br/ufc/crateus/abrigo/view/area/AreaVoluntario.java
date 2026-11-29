@@ -19,7 +19,7 @@ import br.ufc.crateus.abrigo.view.componentes.Tema;
 
 import java.util.List;
 
-/** Área do Voluntário (menu do protótipo + "Meus animais" e "Meu perfil"). */
+
 public class AreaVoluntario extends AreaUsuario {
 
     private static final long serialVersionUID = 1L;

@@ -1,4 +1,3 @@
-
 package br.ufc.crateus.abrigo.repository;
 
 import br.ufc.crateus.abrigo.exception.AbrigoException;
@@ -126,7 +125,9 @@ public final class DadosIniciais {
                 EstadoSaude.CRITICO, "Fratura de fêmur após atropelamento", dias(-10),
                 Temperamento.CALMO, "Macho", false);
 
-        
+        Animal pipoca = animal(db, "Pipoca", Especie.OUTRO, "Coelho", 1, Porte.PEQUENO,
+                EstadoSaude.SAUDAVEL, "Saudável", dias(-20),
+                Temperamento.TIMIDO, "Fêmea", false);
 
         Animal frajola = animal(db, "Frajola", Especie.GATO, "SRD", 5, Porte.PEQUENO,
                 EstadoSaude.SAUDAVEL, "Saudável", dias(-160),
@@ -148,7 +149,10 @@ public final class DadosIniciais {
                 EstadoSaude.EM_TRATAMENTO, "Filhote em tratamento de verminose", dias(-7),
                 Temperamento.BRINCALHAO, "Fêmea", false);
 
-       
+        Animal kike = animal(db, "Zeca", Especie.OUTRO, "Calopsita", 2, Porte.PEQUENO,
+                EstadoSaude.SAUDAVEL, "Saudável", dias(-45),
+                Temperamento.BRINCALHAO, "Macho", false);
+
         Animal tom = animal(db, "Tom", Especie.GATO, "SRD", 10, Porte.MEDIO,
                 EstadoSaude.SAUDAVEL, "Idoso, saudável", dias(-60),
                 Temperamento.CALMO, "Macho", true);

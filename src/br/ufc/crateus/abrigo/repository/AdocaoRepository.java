@@ -17,7 +17,7 @@ public class AdocaoRepository extends RepositorioEmMemoria<Adocao> {
         return filtrar(a -> a.getAdotante().equals(candidato));
     }
 
-    /** Indica se o animal já fez parte de alguma adoção (regra 1). */
+   
     public boolean possuiHistorico(Animal animal) {
         return !listarPorAnimal(animal).isEmpty();
     }

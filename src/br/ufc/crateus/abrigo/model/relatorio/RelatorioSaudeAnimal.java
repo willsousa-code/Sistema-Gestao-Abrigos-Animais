@@ -10,7 +10,7 @@ import br.ufc.crateus.abrigo.model.saude.Tratamento;
 import br.ufc.crateus.abrigo.model.saude.Vacina;
 import br.ufc.crateus.abrigo.util.DataUtil;
 
-/** Relatório médico individual de um animal, emitido pelo veterinário. */
+
 public class RelatorioSaudeAnimal extends Relatorio {
 
     private final HistoricoMedico historico;

@@ -7,7 +7,6 @@ import br.ufc.crateus.abrigo.util.DataUtil;
 
 import java.time.LocalDateTime;
 
-/** Consulta veterinária, que pode ser agendada para o futuro ou registrada como realizada. */
 public class Consulta extends RegistroMedico implements Agendavel {
 
     private LocalDateTime dataHora;
@@ -47,7 +46,7 @@ public class Consulta extends RegistroMedico implements Agendavel {
         return sb.toString();
     }
 
-    /** Conclui uma consulta agendada, registrando diagnóstico e peso. */
+    
     public void concluir(String diagnostico, double pesoKg) {
         this.diagnostico = diagnostico;
         if (pesoKg > 0) {

@@ -1,6 +1,6 @@
 package br.ufc.crateus.abrigo.model;
 
-/** Informações gerais do abrigo, editáveis pelo administrador. */
+
 public class InfoAbrigo {
 
     private String nome;

@@ -2,7 +2,7 @@ package br.ufc.crateus.abrigo.model.atividade;
 
 import java.time.LocalDateTime;
 
-/** Campanha de vacinação aberta à comunidade. */
+
 public class CampanhaVacinacao extends Atividade {
 
     private String vacinaOfertada;

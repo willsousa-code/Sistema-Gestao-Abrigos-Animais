@@ -6,14 +6,14 @@ import br.ufc.crateus.abrigo.util.DataUtil;
 
 import java.time.LocalDate;
 
-/** Aplicação de vacina, com controle da data da próxima dose. */
+
 public class Vacina extends RegistroMedico {
 
     private final String nome;
     private String lote;
     private String fabricante;
     private LocalDate dataProximaDose;
-    /** Evita repetir o alerta de vencimento para a mesma aplicação. */
+  
     private boolean alertaEmitido;
 
     public Vacina(Animal animal, Veterinario veterinario, String nome, LocalDate dataAplicacao,
@@ -39,7 +39,7 @@ public class Vacina extends RegistroMedico {
         return resumo;
     }
 
-    /** A dose de reforço vence dentro do prazo informado (e ainda não venceu). */
+   
     public boolean isProximaDoVencimento(int dias) {
         if (dataProximaDose == null) {
             return false;

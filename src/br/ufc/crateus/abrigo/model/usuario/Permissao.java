@@ -1,9 +1,6 @@
 package br.ufc.crateus.abrigo.model.usuario;
 
-/**
- * Operações controladas pelo sistema de permissões.
- * Cada subclasse de {@link Usuario} define o seu próprio conjunto.
- */
+
 public enum Permissao {
     VISUALIZAR_ANIMAIS("Visualizar animais"),
     SOLICITAR_ADOCAO("Solicitar adoção"),

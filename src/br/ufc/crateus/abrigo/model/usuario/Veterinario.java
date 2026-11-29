@@ -3,7 +3,6 @@ package br.ufc.crateus.abrigo.model.usuario;
 import java.util.EnumSet;
 import java.util.Set;
 
-/** Veterinário: único perfil que pode alterar informações médicas dos animais (regra 4). */
 public class Veterinario extends Usuario {
 
     private static final Set<Permissao> PERMISSOES = EnumSet.of(

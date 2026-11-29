@@ -2,7 +2,7 @@ package br.ufc.crateus.abrigo.model.atividade;
 
 import java.time.LocalDateTime;
 
-/** Evento beneficente para arrecadação de recursos. */
+
 public class EventoBeneficente extends Atividade {
 
     private double metaArrecadacao;

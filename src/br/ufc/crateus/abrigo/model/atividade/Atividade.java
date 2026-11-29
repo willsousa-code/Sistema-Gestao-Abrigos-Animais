@@ -11,14 +11,6 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
 
-/**
- * Base abstrata de eventos (feiras, campanhas, mutirões, eventos beneficentes)
- * e atividades de apoio. Centraliza controle de vagas e inscrições; cada
- * subclasse informa o seu tipo e os seus detalhes específicos.
- * <p>
- * Para criar um novo tipo de ação (ex.: campanha de arrecadação ou programa de
- * apadrinhamento) basta criar outra subclasse.
- */
 public abstract class Atividade implements Identificavel, Agendavel {
 
     private final int id;
@@ -43,18 +35,18 @@ public abstract class Atividade implements Identificavel, Agendavel {
         this.inscricoes = new ArrayList<>();
     }
 
-    /** Tipo concreto da atividade. */
+    
     public abstract TipoAtividade getTipo();
 
-    /** Informações próprias de cada tipo (meta, vacina, áreas...). */
+    
     public abstract String getDetalhesEspecificos();
 
-    /** Eventos aparecem na tela de eventos; atividades de apoio são sobrescritas. */
+    
     public boolean isEvento() {
         return true;
     }
 
-    // ---------------------------------------------------------------- inscrições
+    
 
     public List<Inscricao> getInscricoesAtivas() {
         List<Inscricao> ativas = new ArrayList<>();
@@ -79,7 +71,7 @@ public abstract class Atividade implements Identificavel, Agendavel {
         return status == StatusAtividade.ABERTA && isFuturo() && getVagasRestantes() > 0;
     }
 
-    /** Adiciona a inscrição; as validações ficam no serviço. */
+    
     public void adicionarInscricao(Inscricao inscricao) {
         inscricoes.add(inscricao);
     }
@@ -88,8 +80,7 @@ public abstract class Atividade implements Identificavel, Agendavel {
         return Collections.unmodifiableList(inscricoes);
     }
 
-    // ---------------------------------------------------------------- getters/setters
-
+    
     @Override
     public int getId() {
         return id;

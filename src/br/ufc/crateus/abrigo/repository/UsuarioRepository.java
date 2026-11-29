@@ -21,7 +21,7 @@ public class UsuarioRepository extends RepositorioEmMemoria<Usuario> {
         return filtrar(u -> u.getTipo() == tipo);
     }
 
-    /** Lista já convertida para a subclasse desejada (ex.: Voluntario.class). */
+   
     public <T extends Usuario> List<T> listar(Class<T> classe) {
         List<T> resultado = new ArrayList<>();
         for (Usuario usuario : listarTodos()) {

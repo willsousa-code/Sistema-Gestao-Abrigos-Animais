@@ -12,7 +12,7 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
-/** Eventos já realizados, participação e próximos eventos agendados. */
+
 public class RelatorioEventosRealizados extends Relatorio {
 
     private final List<Atividade> eventos;

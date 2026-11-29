@@ -6,7 +6,6 @@ import br.ufc.crateus.abrigo.util.DataUtil;
 
 import java.time.LocalDate;
 
-/** Tratamento clínico. Quando marcado como crítico, bloqueia a adoção do animal (regra 6). */
 public class Tratamento extends RegistroMedico {
 
     private String descricao;

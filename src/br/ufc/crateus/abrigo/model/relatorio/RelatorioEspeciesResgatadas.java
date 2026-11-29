@@ -9,7 +9,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/** Ranking das espécies e raças mais resgatadas. */
+
 public class RelatorioEspeciesResgatadas extends Relatorio {
 
     private final List<Animal> animais;

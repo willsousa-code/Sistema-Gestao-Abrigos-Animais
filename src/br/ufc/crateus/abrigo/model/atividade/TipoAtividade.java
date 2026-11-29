@@ -1,6 +1,6 @@
 package br.ufc.crateus.abrigo.model.atividade;
 
-/** Tipos de evento/atividade organizados pelo abrigo. */
+
 public enum TipoAtividade {
     FEIRA_ADOCAO("Feira de Adoção"),
     CAMPANHA_VACINACAO("Campanha de Vacinação"),

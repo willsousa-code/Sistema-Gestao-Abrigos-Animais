@@ -1,6 +1,6 @@
 package br.ufc.crateus.abrigo.model.notificacao;
 
-/** Categorias de notificação geradas pelo sistema. */
+
 public enum TipoNotificacao {
     NOVO_ANIMAL("Novo animal"),
     EVENTO("Evento"),

@@ -6,7 +6,6 @@ import br.ufc.crateus.abrigo.model.usuario.Voluntario;
 
 import java.util.List;
 
-/** Armazena os animais resgatados. */
 public class AnimalRepository extends RepositorioEmMemoria<Animal> {
 
     public List<Animal> listarPorStatus(StatusAdocao status) {

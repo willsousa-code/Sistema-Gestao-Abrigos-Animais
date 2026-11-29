@@ -26,7 +26,7 @@ public class PainelClinico extends JPanel implements Atualizavel {
     private static final long serialVersionUID = 1L;
 
     private final transient Sistema sistema;
-   
+    private final transient Usuario usuario;
     private final JTextField pesquisa = Componentes.campo(14);
     private final JComboBox<Object> especie = Componentes.combo("Todas as espécies", (Object[]) Especie.values());
     private final JComboBox<Object> estado = Componentes.combo("Todos os estados", (Object[]) EstadoSaude.values());
@@ -39,7 +39,7 @@ public class PainelClinico extends JPanel implements Atualizavel {
     public PainelClinico(Sistema sistema, Usuario usuario) {
         super(new BorderLayout(0, 12));
         this.sistema = sistema;
-    
+        this.usuario = usuario;
         setOpaque(false);
 
         JPanel topo = new JPanel(new BorderLayout(0, 8));

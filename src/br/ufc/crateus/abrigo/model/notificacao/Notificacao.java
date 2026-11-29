@@ -9,12 +9,7 @@ import java.time.LocalDateTime;
 import java.util.HashSet;
 import java.util.Set;
 
-/**
- * Mensagem exibida na tela de notificações.
- * <p>
- * Pode ir para um usuário específico, para todos de um perfil ou para todos.
- * Cada usuário marca a notificação como lida de forma independente.
- */
+
 public class Notificacao implements Identificavel {
 
     private final int id;
@@ -22,9 +17,9 @@ public class Notificacao implements Identificavel {
     private final String mensagem;
     private final TipoNotificacao tipo;
     private final LocalDateTime dataHora;
-    /** Destinatário específico (opcional). */
+    
     private final Usuario destinatario;
-    /** Perfil destinatário (opcional). Se os dois forem nulos, vale para todos. */
+   
     private final TipoUsuario perfilDestino;
     private final Set<Integer> lidaPor;
 

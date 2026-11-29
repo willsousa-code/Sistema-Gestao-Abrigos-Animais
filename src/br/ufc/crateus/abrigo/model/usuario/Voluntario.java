@@ -3,7 +3,7 @@ package br.ufc.crateus.abrigo.model.usuario;
 import java.util.EnumSet;
 import java.util.Set;
 
-/** Voluntário da ONG: acompanha animais, participa de ações e pode solicitar adoções. */
+
 public class Voluntario extends Usuario {
 
     private static final Set<Permissao> PERMISSOES = EnumSet.of(

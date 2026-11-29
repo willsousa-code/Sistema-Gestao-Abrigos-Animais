@@ -5,7 +5,6 @@ import br.ufc.crateus.abrigo.model.usuario.Voluntario;
 
 import java.util.Optional;
 
-/** Armazena os candidatos à adoção. */
 public class CandidatoRepository extends RepositorioEmMemoria<Candidato> {
 
     public Optional<Candidato> buscarPorVoluntario(Voluntario voluntario) {

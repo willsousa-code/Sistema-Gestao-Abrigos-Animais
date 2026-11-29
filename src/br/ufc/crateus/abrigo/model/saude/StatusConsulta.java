@@ -1,6 +1,6 @@
 package br.ufc.crateus.abrigo.model.saude;
 
-/** Situação de uma consulta veterinária. */
+
 public enum StatusConsulta {
     AGENDADA("Agendada"),
     REALIZADA("Realizada"),

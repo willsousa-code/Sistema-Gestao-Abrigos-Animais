@@ -2,7 +2,7 @@ package br.ufc.crateus.abrigo.model.atividade;
 
 import java.time.LocalDateTime;
 
-/** Feira para apresentar animais disponíveis ao público. */
+
 public class FeiraAdocao extends Atividade {
 
     private int animaisPrevistos;

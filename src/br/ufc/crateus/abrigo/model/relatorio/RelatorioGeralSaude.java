@@ -13,7 +13,7 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
-/** Panorama de saúde do abrigo: estados, tratamentos, medicamentos, vacinas a vencer e consultas agendadas. */
+
 public class RelatorioGeralSaude extends Relatorio {
 
     private final List<Animal> animais;

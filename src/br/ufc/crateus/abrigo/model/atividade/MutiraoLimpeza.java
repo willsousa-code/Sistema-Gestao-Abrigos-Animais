@@ -2,7 +2,7 @@ package br.ufc.crateus.abrigo.model.atividade;
 
 import java.time.LocalDateTime;
 
-/** Mutirão de limpeza das instalações do abrigo. */
+
 public class MutiraoLimpeza extends Atividade {
 
     private String areas;

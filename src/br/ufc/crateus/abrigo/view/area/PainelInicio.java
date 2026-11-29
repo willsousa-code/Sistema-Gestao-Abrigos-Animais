@@ -20,10 +20,6 @@ import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Locale;
 
-/**
- * Tela inicial de qualquer área. Os indicadores vêm de {@link AreaUsuario#criarIndicadores()},
- * que cada perfil implementa de um jeito (polimorfismo).
- */
 public class PainelInicio extends JPanel implements Atualizavel {
 
     private static final long serialVersionUID = 1L;

@@ -8,7 +8,7 @@ import br.ufc.crateus.abrigo.util.DataUtil;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Animais em tratamento (comum ou crítico) e os tratamentos em andamento. */
+
 public class RelatorioAnimaisEmTratamento extends Relatorio {
 
     private final List<Animal> animais;

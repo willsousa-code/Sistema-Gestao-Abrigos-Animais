@@ -10,20 +10,14 @@ import java.util.Collections;
 import java.util.Objects;
 import java.util.Set;
 
-/**
- * Classe abstrata que reúne o que todo usuário tem em comum.
- * <p>
- * Não pode ser instanciada: só existem Voluntários, Veterinários e Administradores.
- * Cada subclasse implementa os métodos abstratos de forma diferente (polimorfismo),
- * definindo o seu perfil e as suas permissões.
- */
+
 public abstract class Usuario implements Identificavel, Autenticavel {
 
     private final int id;
     private String nome;
     private String email;
     private String telefone;
-    /** Apenas o hash é guardado; não existe getter público para ele (encapsulamento). */
+  
     private String senhaHash;
     private boolean ativo;
     private final LocalDate dataCadastro;
@@ -38,20 +32,15 @@ public abstract class Usuario implements Identificavel, Autenticavel {
         this.dataCadastro = LocalDate.now();
     }
 
-    // ---------------------------------------------------------------- abstratos
-
-    /** Tipo do perfil do usuário. */
     public abstract TipoUsuario getTipo();
 
-    /** Conjunto de permissões específico de cada perfil. */
+    
     protected abstract Set<Permissao> definirPermissoes();
 
-    /** Informação complementar do perfil (CRMV, cargo, disponibilidade...). */
+    
     public abstract String getDetalhePerfil();
 
-    // ---------------------------------------------------------------- comportamento
-
-    /** Usuários desativados perdem todas as permissões. */
+    
     public final boolean possuiPermissao(Permissao permissao) {
         return ativo && definirPermissoes().contains(permissao);
     }
@@ -65,7 +54,7 @@ public abstract class Usuario implements Identificavel, Autenticavel {
         return SenhaUtil.conferir(senha, senhaHash);
     }
 
-    /** Troca a senha somente se a senha atual estiver correta. */
+    
     public boolean alterarSenha(String senhaAtual, String novaSenha) {
         if (!autenticar(senhaAtual)) {
             return false;
@@ -74,13 +63,12 @@ public abstract class Usuario implements Identificavel, Autenticavel {
         return true;
     }
 
-    /** Redefinição feita por um administrador. */
+    
     public void redefinirSenha(String novaSenha) {
         this.senhaHash = SenhaUtil.gerarHash(novaSenha);
     }
 
-    // ---------------------------------------------------------------- getters/setters
-
+    
     @Override
     public int getId() {
         return id;

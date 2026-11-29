@@ -55,7 +55,7 @@ public abstract class RepositorioEmMemoria<T extends Identificavel> implements R
         return dados.size();
     }
 
-    /** Remove todos os registros (usado ao reiniciar os dados). */
+    
     public void limpar() {
         dados.clear();
     }

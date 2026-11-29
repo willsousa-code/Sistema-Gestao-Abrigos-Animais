@@ -1,6 +1,6 @@
 package br.ufc.crateus.abrigo.model.atividade;
 
-/** Situação da inscrição de um voluntário. */
+
 public enum StatusInscricao {
     CONFIRMADA("Confirmada"),
     CANCELADA("Cancelada"),

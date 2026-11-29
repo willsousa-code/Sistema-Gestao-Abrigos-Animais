@@ -6,10 +6,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/**
- * Prontuário completo de um animal: agrega todos os registros médicos
- * (composição) em ordem cronológica, do mais recente para o mais antigo.
- */
+
 public class HistoricoMedico {
 
     private final Animal animal;

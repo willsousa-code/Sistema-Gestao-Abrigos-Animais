@@ -8,11 +8,6 @@ import br.ufc.crateus.abrigo.util.GeradorId;
 
 import java.time.LocalDate;
 
-/**
- * Base abstrata de todo registro do prontuário (consulta, vacina, medicamento,
- * tratamento e cirurgia). O histórico médico trata todos os registros de forma
- * uniforme por meio desta classe (polimorfismo), e cada subclasse descreve a si mesma.
- */
 public abstract class RegistroMedico implements Identificavel, Comparable<RegistroMedico> {
 
     private final int id;
@@ -29,13 +24,13 @@ public abstract class RegistroMedico implements Identificavel, Comparable<Regist
         this.observacoes = observacoes;
     }
 
-    /** Nome do tipo de registro exibido no histórico (Consulta, Vacina...). */
+    
     public abstract String getTipoRegistro();
 
-    /** Descrição resumida e específica de cada tipo de registro. */
+   
     public abstract String getResumo();
 
-    /** Linha formatada usada no histórico e nos relatórios. */
+   
     public String formatarLinha() {
         return String.format("%s | %-11s | %s | Vet.: %s",
                 DataUtil.formatar(data), getTipoRegistro(), getResumo(),
@@ -44,7 +39,7 @@ public abstract class RegistroMedico implements Identificavel, Comparable<Regist
 
     @Override
     public int compareTo(RegistroMedico outro) {
-        // mais recentes primeiro
+       
         return outro.data.compareTo(this.data);
     }
 
