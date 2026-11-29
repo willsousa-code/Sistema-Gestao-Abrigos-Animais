@@ -33,12 +33,13 @@ O projeto contempla os seguintes conceitos:
 - Tratamento de exceções.
 - Organização em pacotes.
 
-Integrante
+Integrantes
 
 - Willian Sousa Bezerra
+- FRANCISCA MIRELE FERREIRA BATISTA
 
 ## Disciplina
 
-Programação Orientada a Objetos – UFC 2026
+Programação Orientada a Objetos 
 
 **Professor:** Alan Lopes Melo.
